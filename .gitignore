@@ -1,0 +1,29 @@
+# .gitignore for EcoPulso project
+# -------------------------------------------------
+# Files/folders we DO want to ignore (development artefacts)
+# -------------------------------------------------
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments / environment files
+venv/
+.env
+.envrc
+*.egg-info/
+Dist/
+build/
+
+# IDE / editor temporary files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# NOTE: Do NOT ignore SQLite database files – the app needs ecopulso.db
+# If you ever added a pattern like "*.db", comment it out or remove it.
+# -------------------------------------------------
+# End of .gitignore
